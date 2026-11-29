@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T19:53:36+03:00",
+  "updated_at": "2026-11-30T02:58:15+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
@@ -19,6 +19,20 @@
       "kind": "photo",
       "url": "https://t.me/daily_news_digest/487",
       "src": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss"
+    },
+    {
+      "id": 488,
+      "date": "2026-11-29",
+      "time": "17:47",
+      "title": "Картели Netanyahu и Эйзенкот обсуждали разногласия",
+      "preview": "Премьер-министр Израиля Бенjamин Нетанияху и оппозиционный лидер Гади Эйзенкот провели встречу для сближения, однако новых переговоров не планируется. Об этом сообщают СМИ.",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/488",
+      "src": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 486,
