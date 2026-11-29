@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T10:06:53+03:00",
+  "updated_at": "2026-11-29T19:53:36+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 487,
+      "date": "2026-11-29",
+      "time": "19:04",
+      "title": "Канадский министр финансов: страна в позиции силы",
+      "preview": "Кэтрин Маккенна заявила, что Канада укрепляет международные связи в условиях продолжающейся торговой войны с США. Страна стремится сохранить экономические связи и позиции на…",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/487",
+      "src": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss"
+    },
     {
       "id": 486,
       "date": "2026-11-29",
