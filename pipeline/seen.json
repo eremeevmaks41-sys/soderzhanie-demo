@@ -1,6 +1,7 @@
 {
   "seen": {
     "15a6916f18e369e3517c750720ded272af6a0a1d": "2026-11-30",
+    "807c4dbbed34f2f3d8c4e15d184d40cc26b25ae8": "2026-11-30",
     "39f6fc76b02635a6a76d93c38210eb51244cee28": "2026-11-29",
     "7c2a2ede6e54190e57222d4bb0417c2f842fe5ad": "2026-11-29",
     "2a7c6b1e6aa17145666ee76a65e513f5cfbea458": "2026-11-29",
@@ -1897,6 +1898,10 @@
     "489": {
       "kind": "photo",
       "text": "💰 <b>Sojitz планирует проекты в Узбекистане на $3,3 млрд</b>\n\nЯпонская корпорация Sojitz намерена реализовать в Узбекистане новые проекты на сумму 3,3 млрд долларов, сообщило министерство инвестиций страны.\n\nисточник: <a href=\"https://www.interfax.ru/business/1132231\">Интерфакс</a>"
+    },
+    "490": {
+      "kind": "photo",
+      "text": "⚖️ <b>Президент Польши заблокировал законопроект о смягчении запретов на аборты</b>\n\nПрезидент Польши vetoed bills that would have permitted abortions in cases of fetal abnormalities and decriminalized assistance in obtaining one. The legislation faced strong opposition from the Catholic Church and conservative lawmakers.\n\n• Билл позволял аборты при выявленных аномалиях плода\n• Декриминализация помощи в получении аборта\n• Проект вызвал протесты сторонников прав reproductive\n\nисточник: <a href=\"https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss\">Al Jazeera</a>"
     }
   }
 }

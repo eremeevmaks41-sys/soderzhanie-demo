@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T10:55:12+03:00",
+  "updated_at": "2026-12-01T00:13:05+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 490,
+      "date": "2026-11-30",
+      "time": "23:54",
+      "title": "Президент Польши заблокировал законопроект о смягчении запретов на аборты",
+      "preview": "Президент Польши vetoed bills that would have permitted abortions in cases of fetal abnormalities and decriminalized assistance in obtaining one. The legislation faced strong…",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/490",
+      "src": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss"
+    },
     {
       "id": 489,
       "date": "2026-11-30",
