@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T16:11:40+03:00",
+  "updated_at": "2026-12-06T00:50:32+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 498,
+      "date": "2026-12-06",
+      "time": "00:11",
+      "title": "Иран: национальная идентичность в условиях войны США и Израиля",
+      "preview": "Марк Лмонт Хилл беседует с профессором Хамидом Дабаши о единстве иранцев в ходе конфликта США и Израиля.",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/498",
+      "src": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss"
+    },
     {
       "id": 497,
       "date": "2026-12-05",
