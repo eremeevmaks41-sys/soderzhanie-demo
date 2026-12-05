@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T05:23:07+03:00",
+  "updated_at": "2026-12-05T16:11:40+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 497,
+      "date": "2026-12-05",
+      "time": "16:08",
+      "title": "Пожар на складах в Крыму",
+      "preview": "Пожар на складах в Крыму потушен, сообщает ТАСС. Причины возгорания устанавливаются.",
+      "tags": [
+        "#россия",
+        "#происшествия"
+      ],
+      "kind": "text",
+      "url": "https://t.me/daily_news_digest/497",
+      "src": "https://tass.ru/proisshestviya/28387555"
+    },
     {
       "id": 496,
       "date": "2026-12-05",
