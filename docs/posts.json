@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T16:14:20+03:00",
+  "updated_at": "2026-12-07T00:46:13+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 501,
+      "date": "2026-12-07",
+      "time": "00:19",
+      "title": "Президент Гамбии Барро переизбран на третий срок",
+      "preview": "Адма Барро набрал 39 % голосов и победил главного оппонента Усайну Дарбо на президентских выборах в Гамбии.",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/501",
+      "src": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss"
+    },
     {
       "id": 500,
       "date": "2026-12-06",
