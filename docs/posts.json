@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T00:50:32+03:00",
+  "updated_at": "2026-12-06T06:08:44+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
@@ -75,6 +75,21 @@
       "kind": "photo",
       "url": "https://t.me/daily_news_digest/494",
       "src": "https://www.interfax.ru/world/1133355"
+    },
+    {
+      "id": 499,
+      "date": "2026-12-04",
+      "time": "10:00",
+      "title": "Задержание главы заповедника спarks дебаты о охране в Кении",
+      "preview": "Главный исполнительный директор заповедника Ol Pejeta Джастин Хитт арестован подозревая незаконное хранение трофеев endangered-вид и незарегистрированного оружия. По данным…",
+      "tags": [
+        "#мировыеновости",
+        "#конфликт",
+        "#общество"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/499",
+      "src": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe"
     },
     {
       "id": 493,
