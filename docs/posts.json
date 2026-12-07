@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T06:17:27+03:00",
+  "updated_at": "2026-12-07T18:02:49+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 503,
+      "date": "2026-12-07",
+      "time": "17:24",
+      "title": "Иранцы боятся новых атак при смене лидера Израиля",
+      "preview": "В Тегеране сохраняется тревога из-за возможного обострения конфликта, несмотря на смену руководства в Израиле.",
+      "tags": [
+        "#мировыеновости",
+        "#конфликт"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/503",
+      "src": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss"
+    },
     {
       "id": 501,
       "date": "2026-12-07",
