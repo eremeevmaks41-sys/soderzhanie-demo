@@ -9,6 +9,7 @@
     "0238f1b6cb2cfab4732e2e51560464c000b95748": "2026-12-04",
     "8e60e901a1e6519e32c1f459df94e7a804b43bbc": "2026-12-04",
     "53fcf5751232529d737f12d0b3c204ffe176588b": "2026-12-03",
+    "7a58829d9927b7c9fe0089dd3326f79d2f5ac2ad": "2026-12-03",
     "82bb846238f8fdaac38a32b1425df014bd91872a": "2026-12-02",
     "0d98d6d34b408b8c990b0a80f3f74d4f4f376802": "2026-12-01",
     "15a6916f18e369e3517c750720ded272af6a0a1d": "2026-11-30",
@@ -1957,6 +1958,10 @@
     "501": {
       "kind": "photo",
       "text": "🗳️ <b>Президент Гамбии Барро переизбран на третий срок</b>\n\nАдма Барро набрал 39 % голосов и победил главного оппонента Усайну Дарбо на президентских выборах в Гамбии.\n\n• Главный соперник — Усайну Дарбо\n• Результаты официально опубликованы\n\nисточник: <a href=\"https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss\">Al Jazeera</a>"
+    },
+    "502": {
+      "kind": "photo",
+      "text": "⚖️ <b>Детention журналистов Нигерии под законом о кикислотничестве</b>\n\nЖурналисты Daniel Ojukwu и Fisayo Soyombo из Foundation for Investigative Journalism арестованы под обвинениями в кикислотничестве и клевете. Они расследовали alleged corruption и находятся в заключении перед выборами в январе.\n\n• Оба журналиста отрицают вину и утверждают, что дело политически мотивировано\n• Арест произошел в предвыборный период, что вызвало волну критики\n\nисточник: <a href=\"https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo\">The Guardian</a>"
     }
   }
 }

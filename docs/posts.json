@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T00:46:13+03:00",
+  "updated_at": "2026-12-07T06:17:27+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
@@ -118,6 +118,20 @@
       "kind": "photo",
       "url": "https://t.me/daily_news_digest/499",
       "src": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe"
+    },
+    {
+      "id": 502,
+      "date": "2026-12-03",
+      "time": "19:13",
+      "title": "Детention журналистов Нигерии под законом о кикислотничестве",
+      "preview": "Журналисты Daniel Ojukwu и Fisayo Soyombo из Foundation for Investigative Journalism арестованы под обвинениями в кикислотничестве и клевете. Они расследовали alleged corruption…",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/502",
+      "src": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo"
     },
     {
       "id": 493,
