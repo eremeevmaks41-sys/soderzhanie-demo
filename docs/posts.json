@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T18:02:49+03:00",
+  "updated_at": "2026-12-08T07:56:13+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
@@ -160,6 +160,20 @@
       "kind": "text",
       "url": "https://t.me/daily_news_digest/493",
       "src": "https://tass.ru/obschestvo/28382009"
+    },
+    {
+      "id": 504,
+      "date": "2026-12-03",
+      "time": "08:00",
+      "title": "Гамбийцы голосуют стеклянными шариками",
+      "preview": "В Гамбии от Colonial-era electoral process (1960 года) используют стеклянные шарики для голосования. Система применяется из-за низкой грамотности и сложной географии страны.…",
+      "tags": [
+        "#мировыеновости",
+        "#общество"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/504",
+      "src": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles"
     },
     {
       "id": 492,
