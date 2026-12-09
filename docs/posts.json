@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T21:05:29+03:00",
+  "updated_at": "2026-12-09T06:38:34+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
@@ -19,6 +19,20 @@
       "kind": "photo",
       "url": "https://t.me/daily_news_digest/505",
       "src": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 506,
+      "date": "2026-12-08",
+      "time": "15:40",
+      "title": "Муж подprime подозревается в смерти бегуна",
+      "preview": "Эфиопская бегунья Firehiwot Gesese, 20 лет, найдена мертвой дома в Адди-Абебе. Муж Getahun Eshetu признан главным подозреваемым; он покончил с собой.",
+      "tags": [
+        "#мировыеновости",
+        "#происшествия"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/506",
+      "src": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese"
     },
     {
       "id": 503,
