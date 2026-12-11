@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T04:25:39+03:00",
+  "updated_at": "2026-12-11T20:58:06+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 510,
+      "date": "2026-12-11",
+      "time": "17:22",
+      "title": "Три высшего звена ВСУ убиты в центре Киева",
+      "preview": "В Киеве exploded car bomb killed three senior Ukrainian military figures, including Brigadier General Serhiy Sirchenko, the highest-ranking officer killed in 12 years. Attack…",
+      "tags": [
+        "#мировыеновости",
+        "#конфликт"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/510",
+      "src": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 509,
       "date": "2026-12-11",

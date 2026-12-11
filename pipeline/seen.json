@@ -1,6 +1,7 @@
 {
   "seen": {
     "580b48e1a6cb5bef90427a56a0ecfa887d9aea21": "2026-12-11",
+    "2416c321310846d234863751d1bac6aecf744548": "2026-12-11",
     "9c3418f365ff05f192894f724b44a5ac7759c868": "2026-12-10",
     "6b30bd731a7ab198e9501ba5f4591215e43750a5": "2026-12-09",
     "b81b95a1e37ea42e39f7cf5c248e26cb962ee997": "2026-12-08",
@@ -1997,6 +1998,10 @@
     "509": {
       "kind": "photo",
       "text": "⚠️ <b>Раскрыт масштаб смертности от вспышки нового штамма лихорадки Эбола</b>\n\nВспышка нового штамма лихорадки Эбола в Уганде привела к росту смертности. По данным властей, количество погибших и зараженных подтверждается при проведении лабораторных исследований.\n\nисточник: <a href=\"https://lenta.ru/news/2026/12/11/raskryt-masshtab-smertnosti-ot-vspyshki-novogo-shtamma-lihoradki-ebola/\">Lenta.ru</a>"
+    },
+    "510": {
+      "kind": "photo",
+      "text": "⚠️ <b>Три высшего звена ВСУ убиты в центре Киева</b>\n\nВ Киеве exploded car bomb killed three senior Ukrainian military figures, including Brigadier General Serhiy Sirchenko, the highest-ranking officer killed in 12 years. Attack occurred in city centre.\n\n• Бригадир-general Serhiy Sirchenko killed after 12 years without such high-ranking loss\n• Series of deadly attacks targeting Ukrainian military leadership\n• Incident in central Kyiv highlights ongoing security situation\n\nисточник: <a href=\"https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }
