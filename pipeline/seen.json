@@ -1,5 +1,6 @@
 {
   "seen": {
+    "a9a930462a1ccbc7eaeeb0482766af1042bca20c": "2026-12-12",
     "580b48e1a6cb5bef90427a56a0ecfa887d9aea21": "2026-12-11",
     "2416c321310846d234863751d1bac6aecf744548": "2026-12-11",
     "9c3418f365ff05f192894f724b44a5ac7759c868": "2026-12-10",
@@ -2002,6 +2003,10 @@
     "510": {
       "kind": "photo",
       "text": "⚠️ <b>Три высшего звена ВСУ убиты в центре Киева</b>\n\nВ Киеве exploded car bomb killed three senior Ukrainian military figures, including Brigadier General Serhiy Sirchenko, the highest-ranking officer killed in 12 years. Attack occurred in city centre.\n\n• Бригадир-general Serhiy Sirchenko killed after 12 years without such high-ranking loss\n• Series of deadly attacks targeting Ukrainian military leadership\n• Incident in central Kyiv highlights ongoing security situation\n\nисточник: <a href=\"https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
+    },
+    "511": {
+      "kind": "photo",
+      "text": "⚠️ <b>Мужчина ранен при ударе FPV-дрона в Белгородской области</b>\n\nВ Борисовском округе Белгородской области в селе Грузское житель получил ранения от FPV-дрона. Инцидент произошел в субботу.\n\nисточник: <a href=\"https://www.kommersant.ru/doc/9183412\">Коммерсантъ</a>"
     }
   }
 }
