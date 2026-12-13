@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T12:22:28+03:00",
+  "updated_at": "2026-12-13T04:57:01+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 512,
+      "date": "2026-12-13",
+      "time": "04:50",
+      "title": "Вучич прокомментировал конфликт на Украине",
+      "preview": "Президент Сербии Александар Вучич высказался о ситуации вокруг Украины, заявив, что конфликт может затянуться на годы.",
+      "tags": [
+        "#россия",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/512",
+      "src": "https://lenta.ru/news/2026/12/13/vuchich-vystupil-s-prognozom-naschet-konflikta-na-ukraine/"
+    },
     {
       "id": 511,
       "date": "2026-12-12",
