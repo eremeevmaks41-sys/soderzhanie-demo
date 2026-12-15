@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T09:19:29+03:00",
+  "updated_at": "2026-12-15T07:55:37+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 515,
+      "date": "2026-12-15",
+      "time": "01:54",
+      "title": "Марокко назначает первого посла Израилю",
+      "preview": "Марокко назначил Зинеб Бенталилу первым послом в Израиль, заявив royal palace. Это шаг к углублению отношений, совершенный после прихода к власти нового израильского…",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/515",
+      "src": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+    },
     {
       "id": 514,
       "date": "2026-12-14",
