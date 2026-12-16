@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T05:11:38+03:00",
+  "updated_at": "2026-12-16T18:17:53+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 517,
+      "date": "2026-12-16",
+      "time": "17:50",
+      "title": "Куба освобождает 709 заключенных к Рождеству",
+      "preview": "Куба объявила о амнистии 709 заключенных перед праздниками. Решение обусловлено состоянием здоровья поведенческим характеристиками и типом преступлений.",
+      "tags": [
+        "#мировыеновости",
+        "#общество"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/517",
+      "src": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss"
+    },
     {
       "id": 516,
       "date": "2026-12-16",
