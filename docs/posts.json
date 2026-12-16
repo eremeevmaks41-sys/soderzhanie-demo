@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T07:55:37+03:00",
+  "updated_at": "2026-12-16T05:11:38+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 516,
+      "date": "2026-12-16",
+      "time": "05:07",
+      "title": "Марочко рассказал о закреплении российских военных в Запорожской области",
+      "preview": "Глава администрации Запорожской области сообщил о размещении российских военных в регионе. Детали и сроки размещения не уточнялись.",
+      "tags": [
+        "#россия",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/516",
+      "src": "https://lenta.ru/news/2026/12/16/marochko-rasskazal-o-zakreplenii-rossiyskih-voennyh-v-zaporozhskoy-oblasti/"
+    },
     {
       "id": 515,
       "date": "2026-12-15",
