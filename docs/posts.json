@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T21:56:48+03:00",
+  "updated_at": "2026-12-18T02:30:58+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 522,
+      "date": "2026-12-18",
+      "time": "01:21",
+      "title": "Конгресс США принял закон о файлах Эпштейна над veto Трампа",
+      "preview": "Конгресс США override-нул вето президента Трампа и принял закон о публикации документов Джеффа Эпштейна. Трамп veto-ровал проект, утверждая, что он угрожает приватности жертв и…",
+      "tags": [
+        "#мировыеновости",
+        "#происшествия",
+        "#конфликт"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/522",
+      "src": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 520,
       "date": "2026-12-17",
