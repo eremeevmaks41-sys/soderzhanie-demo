@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T15:29:14+03:00",
+  "updated_at": "2026-12-18T21:46:00+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 525,
+      "date": "2026-12-18",
+      "time": "21:22",
+      "title": "Удары по Крымскому мосту: приостановлены поезда",
+      "preview": "Российские власти приостановили движение поездов по Крымскому мосту после ударов. Точность ущерба пока не уточнена.",
+      "tags": [
+        "#мировыеновости",
+        "#происшествия"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/525",
+      "src": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 524,
       "date": "2026-12-18",
