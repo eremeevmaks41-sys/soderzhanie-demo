@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:32:50+03:00",
+  "updated_at": "2026-12-19T07:55:16+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
@@ -20,6 +20,20 @@
       "kind": "photo",
       "url": "https://t.me/daily_news_digest/526",
       "src": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 527,
+      "date": "2026-12-18",
+      "time": "23:06",
+      "title": "Эритрея вернула Eritreanца, депортированного из США",
+      "preview": "Офисы ООН сообщают, что Эритрея готовит отправку Филимона Гирмая обратно в свою страну. Человек был депортирован в Экваториаль-Guinea, несмотря на статус беженца и решение…",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/527",
+      "src": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
     },
     {
       "id": 525,
