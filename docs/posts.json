@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T19:55:20+03:00",
+  "updated_at": "2026-12-20T00:09:31+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 530,
+      "date": "2026-12-19",
+      "time": "23:56",
+      "title": "Куба предупреждает о «адской земле» при атаке из-за роста напряжения с США",
+      "preview": "Лидер Кубы Мигель Диас-Канель заявил, что Гавана не ищет войны с США, но готова к самообороне. Напряжение между странами растет.",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/530",
+      "src": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
+    },
     {
       "id": 529,
       "date": "2026-12-19",
