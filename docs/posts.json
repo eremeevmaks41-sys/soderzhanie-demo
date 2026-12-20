@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T00:09:31+03:00",
+  "updated_at": "2026-12-20T03:44:48+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
@@ -19,6 +19,21 @@
       "kind": "photo",
       "url": "https://t.me/daily_news_digest/530",
       "src": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
+    },
+    {
+      "id": 531,
+      "date": "2026-12-19",
+      "time": "20:22",
+      "title": "Румыния обвиняет Россию в ударе по кораблям в водах НАТО",
+      "preview": "Румынские власти обвиняют Россию в атаке на три грузовых судна в румынских водах Черного моря. Инцидент произошел в контексте растущих европейских опасений по поводу действий…",
+      "tags": [
+        "#мировыеновости",
+        "#конфликт",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/531",
+      "src": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 529,
