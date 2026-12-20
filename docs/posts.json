@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:20:56+03:00",
+  "updated_at": "2026-12-20T22:56:14+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 534,
+      "date": "2026-12-20",
+      "time": "22:40",
+      "title": "Маленький ребенок погиб при пожаре в российском регионе",
+      "preview": "Ребенок погиб в результате пожара. Детали трагедии уточняются",
+      "tags": [
+        "#россия",
+        "#происшествия"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/534",
+      "src": "https://lenta.ru/news/2026/12/21/malenkiy-rebenok-pogib-pri-pozhare-v-rossiyskom-regione/"
+    },
     {
       "id": 533,
       "date": "2026-12-20",
