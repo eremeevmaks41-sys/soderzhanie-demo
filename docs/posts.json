@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:54:45+03:00",
+  "updated_at": "2026-12-22T01:56:11+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 537,
+      "date": "2026-12-22",
+      "time": "01:07",
+      "title": "Катер с мигрантами достиг пляжа Сан-Диего",
+      "preview": "Катер с группой мигрантов прибыл на пляж Сан-Диего. Люди выбегали с лодки на песок. Точное число пассажиров и их национальность не уточнялись.",
+      "tags": [
+        "#мировыеновости",
+        "#общество"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/537",
+      "src": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss"
+    },
     {
       "id": 536,
       "date": "2026-12-21",
