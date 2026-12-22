@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T18:46:21+03:00",
+  "updated_at": "2026-12-23T00:23:29+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 540,
+      "date": "2026-12-23",
+      "time": "00:09",
+      "title": "ООН увеличила запрос помощи для Палестины до $4,6 млрд",
+      "preview": "ООН увеличила запрос гуманитарной помощи для Западного берега и Газы до $4,6 млрд на 2027 год. Из-за израильских ограничений стоимость доставки aid выросла.",
+      "tags": [
+        "#мировыеновости",
+        "#конфликт"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/540",
+      "src": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss"
+    },
     {
       "id": 539,
       "date": "2026-12-22",
