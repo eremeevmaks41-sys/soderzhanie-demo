@@ -2,6 +2,7 @@
   "seen": {
     "3bd5e5372cec67386eb967f77862cf0a35b36db4": "2026-12-22",
     "819b281ff2a18794af0f66c139f9a169ddac485b": "2026-12-22",
+    "49a78f79a5f785b0c7d4b15d3c1c0884f1e6f1d9": "2026-12-22",
     "457fc074a9da10a592add32debf22a3e3232878f": "2026-12-21",
     "9cf993d955b8276d0b9bf68b10b413bd842969d8": "2026-12-21",
     "81f31c2e3c292abe431070172216929775b2b0fc": "2026-12-20",
@@ -1738,6 +1739,10 @@
     "538": {
       "kind": "photo",
       "text": "📉 <b>Бизнес столкнулся с самым слабым спросом со времен пандемии</b>\n\nПо данным «Известий», экономические показатели упали до минимума с начала пандемии, что создает сложную ситуацию для предпринимателей.\n\nисточник: <a href=\"https://www.vedomosti.ru/business/news/2026/12/22/1422795-izvestiya-biznes\">Ведомости</a>"
+    },
+    "539": {
+      "kind": "photo",
+      "text": "💰 <b>Сенегал получил $2 млрд от МВФ amid долгового кризиса</b>\n\nСенегал заключил соглашение с МВФ о кредите в $2 млрд для решения долговой кризиса. Страна сталкивается с финансовыми трудностями из-за огромных обязательств, в том числе неоплаченных зарплат олимпийской сборной.\n\n• $2 billion IMF bailout secured to stabilize economy\n• Crisis sparked by billions in unpaid wages and obligations\n\nисточник: <a href=\"https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss\">Al Jazeera</a>"
     }
   }
 }

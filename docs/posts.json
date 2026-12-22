@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T09:31:40+03:00",
+  "updated_at": "2026-12-22T18:46:21+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 539,
+      "date": "2026-12-22",
+      "time": "18:22",
+      "title": "Сенегал получил $2 млрд от МВФ amid долгового кризиса",
+      "preview": "Сенегал заключил соглашение с МВФ о кредите в $2 млрд для решения долговой кризиса. Страна сталкивается с финансовыми трудностями из-за огромных обязательств, в том числе…",
+      "tags": [
+        "#мировыеновости",
+        "#экономика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/539",
+      "src": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss"
+    },
     {
       "id": 538,
       "date": "2026-12-22",
