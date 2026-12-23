@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T20:10:37+03:00",
+  "updated_at": "2026-12-24T01:49:13+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 544,
+      "date": "2026-12-24",
+      "time": "01:32",
+      "title": "Чили закрывает крупнейшую медь mine из-за экологического кризиса",
+      "preview": "Англо-Американские директора подвергаются судебному разбирательству из-за масштабного загрязнения. Резкое решение властей в регионе Сан-Хуан-дель-Морро.",
+      "tags": [
+        "#мировыеновости",
+        "#конфликт",
+        "#экономика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/544",
+      "src": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss"
+    },
     {
       "id": 543,
       "date": "2026-12-23",
