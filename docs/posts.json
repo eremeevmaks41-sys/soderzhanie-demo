@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T16:40:34+03:00",
+  "updated_at": "2026-12-24T22:54:35+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 547,
+      "date": "2026-12-24",
+      "time": "22:36",
+      "title": "Обрушилась школа в Тульской области",
+      "preview": "В Тульской области обрушилась школа. Пострадавших пока не сообщается, проводится проверка причин обрушения.",
+      "tags": [
+        "#россия",
+        "#происшествия"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/547",
+      "src": "https://lenta.ru/news/2026/12/24/poyavilis-kadry-obrushivsheysya-shkoly-v-tulskoy-oblasti/"
+    },
     {
       "id": 546,
       "date": "2026-12-24",
