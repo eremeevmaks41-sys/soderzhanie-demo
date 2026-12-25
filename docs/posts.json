@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T22:54:35+03:00",
+  "updated_at": "2026-12-25T03:03:35+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
@@ -19,6 +19,20 @@
       "kind": "photo",
       "url": "https://t.me/daily_news_digest/547",
       "src": "https://lenta.ru/news/2026/12/24/poyavilis-kadry-obrushivsheysya-shkoly-v-tulskoy-oblasti/"
+    },
+    {
+      "id": 548,
+      "date": "2026-12-24",
+      "time": "20:14",
+      "title": "Зеленский и Путин: перемирие держится, но есть нарушения",
+      "preview": "Украинский лидер сообщил, что ситуация спокойная в большинстве секторов, а российский президент назвал нарушения незначительными. Стороны обмениваются обвинениями, но общий режим…",
+      "tags": [
+        "#мировыеновости",
+        "#конфликт"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/548",
+      "src": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 546,
