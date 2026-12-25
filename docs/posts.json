@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T22:42:52+03:00",
+  "updated_at": "2026-12-26T02:51:41+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 552,
+      "date": "2026-12-26",
+      "time": "02:21",
+      "title": "Россия ударила по Киеву после истечения перемирия",
+      "preview": "Киевский мэр Валерий Кличко сообщил о взрывах в городе. Жителям urged (призывали) укрываться от ударов.",
+      "tags": [
+        "#мировыеновости",
+        "#происшествия",
+        "#конфликт"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/552",
+      "src": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 551,
       "date": "2026-12-25",
