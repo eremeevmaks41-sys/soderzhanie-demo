@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T02:51:41+03:00",
+  "updated_at": "2026-12-26T08:38:37+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 553,
+      "date": "2026-12-26",
+      "time": "08:28",
+      "title": "Госдолг Украины к концу года превысил $247 млрд",
+      "preview": "Долг государства вырос до рекордных $247 млрд. Ставка по облигациям выросла до 20,5% годовых.",
+      "tags": [
+        "#россия",
+        "#экономика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/553",
+      "src": "https://www.vedomosti.ru/politics/news/2026/12/26/1424176-gosdolg-ukraini-goda"
+    },
     {
       "id": 552,
       "date": "2026-12-26",
