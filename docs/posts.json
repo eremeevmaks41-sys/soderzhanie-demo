@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T16:00:18+03:00",
+  "updated_at": "2026-12-27T21:48:18+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
@@ -19,6 +19,20 @@
       "kind": "photo",
       "url": "https://t.me/daily_news_digest/558",
       "src": "https://tass.ru/sport/28457655"
+    },
+    {
+      "id": 559,
+      "date": "2026-12-27",
+      "time": "11:33",
+      "title": "Посол США назвал режим Кастро 'неустойчивым'",
+      "preview": "Посол США по ООН Майк Вольц заявил, что режим Кубы нестабилен, в то время как растет спекуляция о возможных военных действиях Вашингтона против карибского соседа.",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/559",
+      "src": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "id": 557,
