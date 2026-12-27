@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T21:48:18+03:00",
+  "updated_at": "2026-12-28T02:41:20+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 560,
+      "date": "2026-12-28",
+      "time": "00:08",
+      "title": "Студенты объявляют победу на выборах в Сербии",
+      "preview": "Кандидат от списка Студенты Радомир Саичић набрал 83,7% голосов по предварительным данным опросного института CRTA",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/560",
+      "src": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 558,
       "date": "2026-12-27",
