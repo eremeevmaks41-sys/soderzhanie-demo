@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T08:58:42+03:00",
+  "updated_at": "2026-12-28T19:16:55+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 562,
+      "date": "2026-12-28",
+      "time": "18:34",
+      "title": "От Рузвельта к Трампу: суть антикубинской политики США",
+      "preview": "США поддерживают антикубинскую политику уже десятилетия, стремясь к контролю над островом. Источник: Al Jazeera",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/562",
+      "src": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss"
+    },
     {
       "id": 561,
       "date": "2026-12-28",
