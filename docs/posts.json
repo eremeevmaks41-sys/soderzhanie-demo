@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T12:23:33+03:00",
+  "updated_at": "2026-12-29T20:52:15+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 565,
+      "date": "2026-12-29",
+      "time": "16:34",
+      "title": "Удар США по Гаване: спутниковые снимки показывают разрушения",
+      "preview": "Спутниковые снимки подтверждают разрушение не менее одного здания в Гаване. Точные детали и причины атаки уточняются.",
+      "tags": [
+        "#мировыеновости",
+        "#конфликт"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/565",
+      "src": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 564,
       "date": "2026-12-29",
