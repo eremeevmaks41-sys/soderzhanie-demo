@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T19:16:55+03:00",
+  "updated_at": "2026-12-29T04:44:48+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 563,
+      "date": "2026-12-29",
+      "time": "04:31",
+      "title": "Названа группа населения США, одобряющая удары по Кубе",
+      "preview": "Опросы показали, что часть американцев поддерживает удары по Кубе, считая их необходимыми для защиты национальных интересов",
+      "tags": [
+        "#россия",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/563",
+      "src": "https://lenta.ru/news/2026/12/29/nazvana-obradovavshayasya-udaram-po-kube-gruppa-naseleniya-v-ssha/"
+    },
     {
       "id": 562,
       "date": "2026-12-28",
