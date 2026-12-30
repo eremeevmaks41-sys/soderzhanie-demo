@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T02:25:33+03:00",
+  "updated_at": "2026-12-30T08:59:04+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 567,
+      "date": "2026-12-30",
+      "time": "08:57",
+      "title": "Песков: Россия не влияла на решения Маска по Starlink",
+      "preview": "Пресс-секретарь президента Дмитрий Песков заявил, что Москва не пыталась оказывать давление на Илона Маска в вопросах использования системы Starlink для Украины. Комментарий…",
+      "tags": [
+        "#россия",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/567",
+      "src": "https://www.vedomosti.ru/politics/news/2026/12/30/1425083-peskov-rossiya-ne-pitalas"
+    },
     {
       "id": 566,
       "date": "2026-12-29",
