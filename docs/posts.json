@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T15:08:08+03:00",
+  "updated_at": "2026-12-31T23:53:19+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
@@ -19,6 +19,20 @@
       "kind": "photo",
       "url": "https://t.me/daily_news_digest/571",
       "src": "https://ria.ru/20261231/sk-2142707303.html"
+    },
+    {
+      "id": 572,
+      "date": "2026-12-31",
+      "time": "09:00",
+      "title": "ANC в упадке: проигрыш в местных выборах спустя 30 лет",
+      "preview": "После 30 лет власти партия ANC потерпела поражение на местных выборах в ЮАР. Избиратели обеспокоены отключениями света и воды, урбанистическими проблемами и высоким уровнем…",
+      "tags": [
+        "#мировыеновости",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/572",
+      "src": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading"
     },
     {
       "id": 570,
