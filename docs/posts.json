@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T23:41:14+03:00",
+  "updated_at": "2026-12-31T05:25:59+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 570,
+      "date": "2026-12-31",
+      "time": "05:03",
+      "title": "Одна страна ЕС заявила о 'катастрофической' ситуации на границе с Россией",
+      "preview": "Границы и перемещение людей между Россией и странами ЕС вызывают серьезные проблемы. Авторities одной из стран блока заявили о критическом состоянии ситуации, отметив…",
+      "tags": [
+        "#россия",
+        "#политика"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/570",
+      "src": "https://lenta.ru/news/2026/12/31/v-litve-zayavili-o-katastroficheskoy-situatsii-na-granitse-s-rossiey/"
+    },
     {
       "id": 568,
       "date": "2026-12-30",
