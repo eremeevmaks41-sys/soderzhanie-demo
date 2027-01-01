@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T15:34:01+03:00",
+  "updated_at": "2027-01-02T00:15:25+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 575,
+      "date": "2027-01-01",
+      "time": "23:41",
+      "title": "Жители Гомы встречают 2027 с надеждой на мир",
+      "preview": "Жители города Гома в ДРК встречают новый год с надеждой на мир, несмотря на продолжающийся конфликт и гуманитарный кризис.",
+      "tags": [
+        "#мировыеновости",
+        "#конфликт"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/575",
+      "src": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss"
+    },
     {
       "id": 574,
       "date": "2027-01-01",
