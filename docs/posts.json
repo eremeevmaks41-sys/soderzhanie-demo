@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T23:53:19+03:00",
+  "updated_at": "2027-01-01T05:37:03+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 573,
+      "date": "2027-01-01",
+      "time": "05:09",
+      "title": "Популярное японское лакомство оказалось опасным для здоровья",
+      "preview": "Внимание: популярное японское лакомство может представлять угрозу для здоровья. Рекомендуется соблюдать осторожность при употреблении.",
+      "tags": [
+        "#россия",
+        "#общество"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/573",
+      "src": "https://lenta.ru/news/2027/01/01/populyarnoe-yaponskoe-lakomstvo-okazalos-opasnym-dlya-zdorovya/"
+    },
     {
       "id": 571,
       "date": "2026-12-31",
