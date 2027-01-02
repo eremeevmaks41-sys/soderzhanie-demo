@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T14:16:56+03:00",
+  "updated_at": "2027-01-02T21:11:49+03:00",
   "channel": {
     "name": "Добрые вести",
     "url": "https://t.me/daily_news_digest"
   },
   "posts": [
+    {
+      "id": 578,
+      "date": "2027-01-02",
+      "time": "20:56",
+      "title": "Jeremy Bowen: У этой войны нет четких стратегических целей",
+      "preview": "Ветеран BBC Jeremy Bowen считает, что успешные войны требуют明确 целей, а текущий конфликт между США, Израилем и Ираном их лишен. Автор задается вопросом, каков реальный итог…",
+      "tags": [
+        "#мировыеновости",
+        "#конфликт"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest/578",
+      "src": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 577,
       "date": "2027-01-02",
